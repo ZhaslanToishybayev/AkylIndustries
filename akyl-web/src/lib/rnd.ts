@@ -1,0 +1,201 @@
+export type RndDirection = {
+  slug: string;
+  code: string;
+  name: string;
+  nameRu: string;
+  tagline: string;
+  description: string;
+  researchAreas: string[];
+  publications: number;
+  patents: number;
+  badge: "tech" | "restricted" | "classified";
+  tag: string;
+  trl: number; // Technology Readiness Level 1-9
+};
+
+export const RND_DIRECTIONS: RndDirection[] = [
+  {
+    slug: "autonomous-ai",
+    code: "R&D-01",
+    name: "Autonomous AI Systems",
+    nameRu: "Автономные AI-системы",
+    tagline: "Нейросетевые архитектуры для автономного принятия тактических решений",
+    description: "Разработка нейросетевых архитектур для автономного принятия решений в условиях неопределённости на поле боя. Акцент на explainable AI, adversarial robustness и real-time inference на edge-устройствах.",
+    researchAreas: [
+      "Reinforcement learning для тактического маневрирования",
+      "Adversarial robustness нейросетей к атакам на восприятие",
+      "Explainable AI для военных систем поддержки решений",
+      "Few-shot обучение для новых сценариев с малыми данными",
+      "Нейросимволические системы для логического вывода",
+    ],
+    publications: 14,
+    patents: 3,
+    badge: "classified",
+    tag: "AI",
+    trl: 6,
+  },
+  {
+    slug: "swarm-research",
+    code: "R&D-02",
+    name: "Swarm Intelligence Research",
+    nameRu: "Роевой интеллект",
+    tagline: "Децентрализованные алгоритмы координации мультиагентных систем",
+    description: "Фундаментальные и прикладные исследования алгоритмов роевого интеллекта для военных применений. Разработка протоколов консенсуса, стратегий распределения задач и методов устойчивости роя.",
+    researchAreas: [
+      "Bio-inspired алгоритмы (PSO, ACO, муравьиные колонии)",
+      "Распределённые протоколы консенсуса без сервера",
+      "Адаптивное формирование роя под тактическую задачу",
+      "Устойчивость роя при потере агентов и помехах",
+      "Масштабируемость до 1024+ агентов",
+    ],
+    publications: 9,
+    patents: 2,
+    badge: "classified",
+    tag: "SWARM",
+    trl: 5,
+  },
+  {
+    slug: "sensor-fusion-research",
+    code: "R&D-03",
+    name: "Advanced Sensor Fusion",
+    nameRu: "Продвинутое слияние сенсоров",
+    tagline: "Мультимодальная интеграция данных для всепогодного восприятия поля боя",
+    description: "Разработка алгоритмов глубокого слияния данных с оптических, тепловых, радарных и LiDAR-датчиков для создания единой точной картины боевой обстановки в любых условиях.",
+    researchAreas: [
+      "Deep learning fusion оптики и радара",
+      "3D реконструкция из sparse point cloud",
+      "Всепогодная классификация: дождь, туман, ночь",
+      "Калибровка мультисенсорных систем",
+      "Temporal fusion для предсказания траекторий",
+    ],
+    publications: 11,
+    patents: 4,
+    badge: "tech",
+    tag: "SENSOR",
+    trl: 7,
+  },
+  {
+    slug: "ew-research",
+    code: "R&D-04",
+    name: "Electronic Warfare R&D",
+    nameRu: "Разработки в области РЭБ",
+    tagline: "Наступательные и оборонительные системы радиоэлектронной борьбы",
+    description: "Исследования в области программируемой радиоэлектронной борьбы — от создания средств помех и спуфинга до систем защиты собственных платформ от РЭБ-атак.",
+    researchAreas: [
+      "Software-defined radio (SDR) архитектуры для РЭБ",
+      "AI-powered adaptive jamming стратегии",
+      "Anti-jamming алгоритмы для GNSS-систем",
+      "Когнитивный радар с адаптацией к РЭБ-среде",
+      "ECCM: электронные контрмеры к контрмерам",
+    ],
+    publications: 6,
+    patents: 5,
+    badge: "classified",
+    tag: "EW",
+    trl: 5,
+  },
+  {
+    slug: "robotics-research",
+    code: "R&D-05",
+    name: "Advanced Robotics",
+    nameRu: "Продвинутая робототехника",
+    tagline: "Механические платформы нового поколения для экстремальных условий",
+    description: "Разработка механических платформ UAV и UGV для экстремальных климатических условий Казахстана: от -50°C в степях до +50°C в пустынях, высокогорья и условий химического загрязнения.",
+    researchAreas: [
+      "Гусеничные и ногоходные UGV для бездорожья",
+      "Складные мультироторные UAV для носимого применения",
+      "Защита электроники от температурных экстремумов",
+      "Аварийное приземление и восстановление в поле",
+      "Модульная быстросменная архитектура payload",
+    ],
+    publications: 8,
+    patents: 6,
+    badge: "tech",
+    tag: "ROBOTICS",
+    trl: 7,
+  },
+  {
+    slug: "secure-comms-research",
+    code: "R&D-06",
+    name: "Secure Communications",
+    nameRu: "Защищённые коммуникации",
+    tagline: "Квантово-устойчивые протоколы для военных тактических сетей",
+    description: "Разработка post-quantum криптографии и тактических mesh-сетей для устойчивых военных коммуникаций в условиях активного РЭБ-противодействия и ограниченной инфраструктуры.",
+    researchAreas: [
+      "Реализация CRYSTALS-Kyber и CRYSTALS-Dilithium",
+      "Тактические MANET-протоколы для UAV роёв",
+      "Оппортунистическая маршрутизация в contested среде",
+      "Стеганография для скрытых военных коммуникаций",
+      "Hardware security modules (HSM) для полевых условий",
+    ],
+    publications: 7,
+    patents: 3,
+    badge: "restricted",
+    tag: "COMM",
+    trl: 6,
+  },
+  {
+    slug: "simulation-research",
+    code: "R&D-07",
+    name: "Combat Simulation & Digital Twin",
+    nameRu: "Симуляция и цифровые двойники",
+    tagline: "Высокоточные виртуальные среды для разработки и обучения",
+    description: "Создание высокоточных цифровых двойников боевых систем и театров военных действий для ускорения разработки AI-алгоритмов, обучения операторов и планирования операций.",
+    researchAreas: [
+      "Физически корректная симуляция на UE5",
+      "Процедурная генерация театров военных действий",
+      "Synthetic data pipeline для обучения AI-моделей",
+      "HIL (hardware-in-the-loop) интеграция",
+      "Multi-agent симуляция тысяч сущностей",
+    ],
+    publications: 5,
+    patents: 1,
+    badge: "tech",
+    tag: "SIM",
+    trl: 8,
+  },
+  {
+    slug: "eod-research",
+    code: "R&D-08",
+    name: "EOD & CBRN Detection",
+    nameRu: "Обнаружение ВОП и ХБРЯ-угроз",
+    tagline: "Автономные системы для работы в опасных зонах заражения",
+    description: "Разработка сенсорных и роботизированных систем для обнаружения и нейтрализации взрывоопасных предметов, химических, биологических и радиационных угроз в автономном режиме.",
+    researchAreas: [
+      "Спектроскопия для идентификации ВВ дистанционно",
+      "Химические сенсоры нового поколения на основе MOF",
+      "Робот-манипуляторы для нейтрализации ИЭУ",
+      "CBRN detection и защита платформы",
+      "Картографирование заражённых территорий",
+    ],
+    publications: 4,
+    patents: 2,
+    badge: "restricted",
+    tag: "CBRN",
+    trl: 5,
+  },
+  {
+    slug: "human-machine",
+    code: "R&D-09",
+    name: "Human-Machine Interface",
+    nameRu: "Интерфейс человек-машина",
+    tagline: "Эргономичные интерфейсы управления автономными системами в бою",
+    description: "Проектирование интуитивных интерфейсов для управления одним оператором роями до 50 UAV/UGV в режиме реального времени с минимальной когнитивной нагрузкой.",
+    researchAreas: [
+      "Minimal-attention UI для управления роями",
+      "AR-интерфейсы поля боя (Microsoft HoloLens)",
+      "Voice и gesture control для тактических систем",
+      "Cognitive load reduction в stress-условиях",
+      "Eye-tracking для адаптивного переключения внимания",
+    ],
+    publications: 3,
+    patents: 1,
+    badge: "tech",
+    tag: "HMI",
+    trl: 6,
+  },
+];
+
+export function getRndDirection(slug: string): RndDirection | undefined {
+  return RND_DIRECTIONS.find((r) => r.slug === slug);
+}
