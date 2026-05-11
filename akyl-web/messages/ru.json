@@ -1,0 +1,43 @@
+{
+  "nav": {
+    "capabilities": "Возможности",
+    "programs": "Программы",
+    "systems": "Системы",
+    "rnd": "R&D Центр",
+    "projects": "Проекты",
+    "contact": "Контакт",
+    "cta": "Запрос"
+  },
+  "hero": {
+    "title": "Будущее автономной обороны",
+    "subtitle": "AI • Роевые системы • Национальная безопасность • Автономные платформы",
+    "cta_partnership": "Стратегическое партнёрство",
+    "cta_program": "Обсудить программу",
+    "cta_gov": "Связь с МО"
+  },
+  "footer": {
+    "tagline": "Автономные оборонные системы национального уровня",
+    "copyright": "© 2026 Akyl Industries. Все права защищены.",
+    "sections": {
+      "company": "Компания",
+      "technology": "Технологии",
+      "programs": "Программы",
+      "cooperation": "Сотрудничество"
+    },
+    "links": {
+      "about": "О компании",
+      "rnd": "R&D Центр",
+      "careers": "Карьера",
+      "capabilities": "Возможности",
+      "systems": "Системы",
+      "missionControl": "Mission Control",
+      "defensePrograms": "Defense Programs",
+      "strategicProjects": "Проекты",
+      "government": "Государственные структуры",
+      "partnerships": "Партнёрства",
+      "investors": "Инвесторам",
+      "media": "Медиа",
+      "contact": "Безопасная связь"
+    }
+  }
+}

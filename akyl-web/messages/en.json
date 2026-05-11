@@ -1,0 +1,43 @@
+{
+  "nav": {
+    "capabilities": "Capabilities",
+    "programs": "Programs",
+    "systems": "Systems",
+    "rnd": "R&D Center",
+    "projects": "Projects",
+    "contact": "Contact",
+    "cta": "Inquiry"
+  },
+  "hero": {
+    "title": "Building the Future of Autonomous Defense",
+    "subtitle": "AI • Swarm Systems • National Security • Autonomous Platforms",
+    "cta_partnership": "Strategic Partnership",
+    "cta_program": "Discuss Program",
+    "cta_gov": "Government Relations"
+  },
+  "footer": {
+    "tagline": "Autonomous Defense Systems at National Scale",
+    "copyright": "© 2026 Akyl Industries. All rights reserved.",
+    "sections": {
+      "company": "Company",
+      "technology": "Technology",
+      "programs": "Programs",
+      "cooperation": "Cooperation"
+    },
+    "links": {
+      "about": "About",
+      "rnd": "R&D Center",
+      "careers": "Careers",
+      "capabilities": "Capabilities",
+      "systems": "Systems",
+      "missionControl": "Mission Control",
+      "defensePrograms": "Defense Programs",
+      "strategicProjects": "Strategic Projects",
+      "government": "Government Relations",
+      "partnerships": "Partnerships",
+      "investors": "Investor Relations",
+      "media": "Media",
+      "contact": "Secure Contact"
+    }
+  }
+}

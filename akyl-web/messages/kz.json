@@ -1,0 +1,43 @@
+{
+  "nav": {
+    "capabilities": "Мүмкіндіктер",
+    "programs": "Бағдарламалар",
+    "systems": "Жүйелер",
+    "rnd": "R&D Орталық",
+    "projects": "Жобалар",
+    "contact": "Байланыс",
+    "cta": "Сұраныс"
+  },
+  "hero": {
+    "title": "Автономды қорғаныстың болашағы",
+    "subtitle": "AI • Жиын жүйелер • Ұлттық қауіпсіздік • Автономды платформалар",
+    "cta_partnership": "Стратегиялық серіктестік",
+    "cta_program": "Бағдарламаны талқылау",
+    "cta_gov": "ҚМ байланысы"
+  },
+  "footer": {
+    "tagline": "Ұлттық деңгейдегі автономды қорғаныс жүйелері",
+    "copyright": "© 2026 Akyl Industries. Барлық құқықтар қорғалған.",
+    "sections": {
+      "company": "Компания",
+      "technology": "Технологиялар",
+      "programs": "Бағдарламалар",
+      "cooperation": "Ынтымақтастық"
+    },
+    "links": {
+      "about": "Компания туралы",
+      "rnd": "R&D Орталық",
+      "careers": "Мансап",
+      "capabilities": "Мүмкіндіктер",
+      "systems": "Жүйелер",
+      "missionControl": "Mission Control",
+      "defensePrograms": "Defense Programs",
+      "strategicProjects": "Жобалар",
+      "government": "Мемлекеттік құрылымдар",
+      "partnerships": "Серіктестіктер",
+      "investors": "Инвесторларға",
+      "media": "Медиа",
+      "contact": "Қауіпсіз байланыс"
+    }
+  }
+}
