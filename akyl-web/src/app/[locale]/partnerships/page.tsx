@@ -1,6 +1,17 @@
+import type { Metadata } from "next";
 import PageHero from "@/components/ui/PageHero";
 import ScrollReveal from "@/components/ui/ScrollReveal";
 import ContactForm from "@/components/ui/ContactForm";
+
+export const metadata: Metadata = {
+  title: "Strategic Partnerships | Akyl Industries",
+  description: "Defense contractor partnerships, industrial alliances, and export cooperation with Akyl Industries. Join the Kazakhstan defense technology ecosystem.",
+  openGraph: {
+    title: "Strategic Partnerships | Akyl Industries",
+    description: "Defense contractor partnerships and strategic alliances.",
+    type: "website",
+  },
+};
 
 const PARTNER_FIELDS = [
   { name: "company", label: "Компания", type: "text" as const, required: true },
@@ -64,7 +75,7 @@ export default function PartnershipsPage() {
           {/* Partner types */}
           <ScrollReveal>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-16">
-              {PARTNER_TYPES.map((pt, i) => (
+              {PARTNER_TYPES.map((pt) => (
                 <div
                   key={pt.title}
                   className="p-6 rounded-lg"

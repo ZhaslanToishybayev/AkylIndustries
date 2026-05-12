@@ -1,5 +1,16 @@
+import type { Metadata } from "next";
 import PageHero from "@/components/ui/PageHero";
 import ScrollReveal from "@/components/ui/ScrollReveal";
+
+export const metadata: Metadata = {
+  title: "About Akyl Industries — DefenseTech Company",
+  description: "Akyl Industries is Kazakhstan's leading autonomous defense systems company. Founded 2021. Specializing in AI combat systems, swarm intelligence, and autonomous platforms for national defense.",
+  openGraph: {
+    title: "About Akyl Industries — DefenseTech Company",
+    description: "Kazakhstan's leading autonomous defense systems company. AI • Swarm Systems • National Security.",
+    type: "website",
+  },
+};
 
 const TIMELINE = [
   { year: "2021", event: "Основание Akyl Industries. Первые исследования в области автономной навигации." },

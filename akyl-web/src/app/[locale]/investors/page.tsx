@@ -1,6 +1,17 @@
+import type { Metadata } from "next";
 import PageHero from "@/components/ui/PageHero";
 import ScrollReveal from "@/components/ui/ScrollReveal";
 import ContactForm from "@/components/ui/ContactForm";
+
+export const metadata: Metadata = {
+  title: "Investor Relations | Akyl Industries",
+  description: "Investment opportunities in Kazakhstan's leading DefenseTech company. Autonomous systems, AI battlefield platforms, and national security technology.",
+  openGraph: {
+    title: "Investor Relations | Akyl Industries",
+    description: "Investment opportunities in Kazakhstan's leading DefenseTech company.",
+    type: "website",
+  },
+};
 
 const INVESTOR_FIELDS = [
   { name: "fund", label: "Фонд / компания", type: "text" as const, required: true },

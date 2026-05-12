@@ -1,6 +1,17 @@
+import type { Metadata } from "next";
 import PageHero from "@/components/ui/PageHero";
 import ScrollReveal from "@/components/ui/ScrollReveal";
 import ContactForm from "@/components/ui/ContactForm";
+
+export const metadata: Metadata = {
+  title: "Government Relations | Akyl Industries",
+  description: "Strategic defense cooperation with the Ministry of Defence and government agencies of Kazakhstan. Defense contracts, joint R&D programs, and national security systems.",
+  openGraph: {
+    title: "Government Relations | Akyl Industries",
+    description: "Strategic defense cooperation and government relations for national security programs.",
+    type: "website",
+  },
+};
 
 const GOV_FIELDS = [
   { name: "org", label: "Организация / ведомство", type: "text" as const, required: true },

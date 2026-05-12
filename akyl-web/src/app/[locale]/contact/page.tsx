@@ -1,6 +1,17 @@
+import type { Metadata } from "next";
 import PageHero from "@/components/ui/PageHero";
 import ScrollReveal from "@/components/ui/ScrollReveal";
 import ContactForm from "@/components/ui/ContactForm";
+
+export const metadata: Metadata = {
+  title: "Secure Contact | Akyl Industries",
+  description: "Contact Akyl Industries. Headquarters: Astana. R&D Center: Almaty. Defense contracts, strategic partnerships, and investor relations.",
+  openGraph: {
+    title: "Secure Contact | Akyl Industries",
+    description: "Headquarters: Astana. R&D Center: Almaty.",
+    type: "website",
+  },
+};
 
 const CONTACT_FIELDS = [
   { name: "name", label: "Имя", type: "text" as const, required: true },

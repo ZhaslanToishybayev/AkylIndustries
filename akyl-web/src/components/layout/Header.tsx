@@ -5,12 +5,17 @@ import { useTranslations, useLocale } from "next-intl";
 import { Link, usePathname, useRouter } from "@/i18n/navigation";
 
 const NAV_LINKS = [
-  { key: "capabilities", href: "/capabilities" },
-  { key: "programs",     href: "/programs" },
-  { key: "systems",      href: "/systems" },
-  { key: "rnd",          href: "/r-and-d" },
-  { key: "projects",     href: "/projects" },
-  { key: "contact",      href: "/contact" },
+  { key: "capabilities",   href: "/capabilities" },
+  { key: "systems",        href: "/systems" },
+  { key: "rnd",            href: "/r-and-d" },
+  { key: "projects",       href: "/projects" },
+  { key: "missionControl", href: "/mission-control" },
+  { key: "contact",        href: "/contact" },
+] as const;
+
+const SECONDARY_NAV_LINKS = [
+  { key: "about",  href: "/about" },
+  { key: "media",  href: "/media" },
 ] as const;
 
 const LOCALES = [
@@ -169,6 +174,17 @@ export default function Header() {
                 onClick={() => setMenuOpen(false)}
                 className="text-sm tracking-widest uppercase py-2"
                 style={{ color: "#F0E8DC", fontFamily: "var(--font-commissioner)" }}
+              >
+                {t(key)}
+              </Link>
+            ))}
+            {SECONDARY_NAV_LINKS.map(({ key, href }) => (
+              <Link
+                key={key}
+                href={href}
+                onClick={() => setMenuOpen(false)}
+                className="text-sm tracking-widest uppercase py-2"
+                style={{ color: "rgba(240,232,220,0.5)", fontFamily: "var(--font-commissioner)" }}
               >
                 {t(key)}
               </Link>
