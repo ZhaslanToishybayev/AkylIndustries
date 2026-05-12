@@ -74,7 +74,7 @@ export default function CoreSystemsPreview() {
                     <ClassifiedBadge variant={sys.badge as "tech" | "restricted" | "classified"} />
                   </div>
                   <h3
-                    className="text-sm font-semibold leading-snug"
+                    className="text-base font-semibold leading-snug"
                     style={{ color: "#F0E8DC", fontFamily: "var(--font-unbounded)" }}
                   >
                     {sys.name}

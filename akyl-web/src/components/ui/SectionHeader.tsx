@@ -21,15 +21,19 @@ export default function SectionHeader({ label, title, subtitle, align = "left" }
         </div>
       )}
       <h2
-        className="text-2xl sm:text-3xl lg:text-4xl font-bold leading-tight"
-        style={{ color: "#F0E8DC", fontFamily: "var(--font-unbounded)" }}
+        className="font-bold leading-tight"
+        style={{
+          color: "#F0E8DC",
+          fontFamily: "var(--font-unbounded)",
+          fontSize: "clamp(1.8rem, 3.5vw, 3rem)",
+        }}
       >
         {title}
       </h2>
       {subtitle && (
         <p
-          className="text-sm leading-relaxed max-w-xl"
-          style={{ color: "rgba(240, 232, 220, 0.55)", fontFamily: "var(--font-commissioner)" }}
+          className="text-base leading-relaxed max-w-2xl"
+          style={{ color: "rgba(240, 232, 220, 0.6)", fontFamily: "var(--font-commissioner)" }}
         >
           {subtitle}
         </p>

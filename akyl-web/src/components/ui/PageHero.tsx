@@ -38,15 +38,20 @@ export default function PageHero({ label, badge, title, subtitle }: Props) {
             {badge && <ClassifiedBadge variant={badge} />}
           </div>
           <h1
-            className="text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight"
-            style={{ color: "#F0E8DC", fontFamily: "var(--font-unbounded)", lineHeight: 1.05 }}
+            className="font-bold leading-tight"
+            style={{
+              color: "#F0E8DC",
+              fontFamily: "var(--font-unbounded)",
+              lineHeight: 1.05,
+              fontSize: "clamp(2.4rem, 5vw, 4.5rem)",
+            }}
           >
             {title}
           </h1>
           {subtitle && (
             <p
-              className="text-sm leading-relaxed max-w-xl"
-              style={{ color: "rgba(240,232,220,0.55)", fontFamily: "var(--font-commissioner)" }}
+              className="text-base leading-relaxed max-w-2xl"
+              style={{ color: "rgba(240,232,220,0.6)", fontFamily: "var(--font-commissioner)" }}
             >
               {subtitle}
             </p>

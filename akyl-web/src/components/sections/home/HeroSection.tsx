@@ -54,7 +54,7 @@ export default function HeroSection() {
             style={{
               color: "#F0E8DC",
               fontFamily: "var(--font-unbounded)",
-              fontSize: "clamp(2.4rem, 5.5vw, 5rem)",
+              fontSize: "clamp(3rem, 6.5vw, 6.5rem)",
               lineHeight: 1.03,
             }}
             initial={{ opacity: 0, y: 30 }}
@@ -70,8 +70,8 @@ export default function HeroSection() {
             style={{
               color: "rgba(240, 232, 220, 0.45)",
               fontFamily: "var(--font-commissioner)",
-              fontSize: "clamp(0.65rem, 1vw, 0.8rem)",
-              letterSpacing: "0.22em",
+              fontSize: "clamp(0.75rem, 1.1vw, 0.95rem)",
+              letterSpacing: "0.2em",
             }}
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}

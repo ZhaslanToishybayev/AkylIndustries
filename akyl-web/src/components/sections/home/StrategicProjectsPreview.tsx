@@ -120,7 +120,7 @@ export default function StrategicProjectsPreview() {
 
                   {/* Objective */}
                   <p
-                    className="text-xs leading-relaxed flex-1"
+                    className="text-sm leading-relaxed flex-1"
                     style={{ color: "rgba(240,232,220,0.5)", fontFamily: "var(--font-commissioner)" }}
                   >
                     {proj.objective}

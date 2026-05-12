@@ -76,13 +76,13 @@ export default function TrustBlock() {
                   {item.icon}
                 </div>
                 <h3
-                  className="text-sm font-semibold mb-2 tracking-wide"
+                  className="text-base font-semibold mb-2 tracking-wide"
                   style={{ color: "#F0E8DC", fontFamily: "var(--font-unbounded)" }}
                 >
                   {item.title}
                 </h3>
                 <p
-                  className="text-xs leading-relaxed"
+                  className="text-sm leading-relaxed"
                   style={{ color: "rgba(240, 232, 220, 0.5)", fontFamily: "var(--font-commissioner)" }}
                 >
                   {item.desc}

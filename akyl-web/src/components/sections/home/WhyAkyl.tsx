@@ -117,7 +117,7 @@ export default function WhyAkyl() {
                   {adv.title}
                 </h3>
                 <p
-                  className="text-xs leading-relaxed"
+                  className="text-sm leading-relaxed"
                   style={{ color: "rgba(240,232,220,0.5)", fontFamily: "var(--font-commissioner)" }}
                 >
                   {adv.desc}

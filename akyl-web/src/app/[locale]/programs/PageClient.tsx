@@ -81,7 +81,7 @@ export default function ProgramsPageClient() {
                         </span>
                       </div>
                       <p
-                        className="text-xs leading-relaxed"
+                        className="text-sm leading-relaxed"
                         style={{ color: "rgba(240,232,220,0.55)", fontFamily: "var(--font-commissioner)" }}
                       >
                         {prog.objective}
