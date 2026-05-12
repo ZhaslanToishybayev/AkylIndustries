@@ -1,3 +1,5 @@
+"use client";
+
 import { RND_DIRECTIONS } from "@/lib/rnd";
 import ClassifiedBadge from "@/components/ui/ClassifiedBadge";
 import PageHero from "@/components/ui/PageHero";

@@ -1,3 +1,5 @@
+"use client";
+
 import ScrollReveal from "@/components/ui/ScrollReveal";
 import SectionHeader from "@/components/ui/SectionHeader";
 import ClassifiedBadge from "@/components/ui/ClassifiedBadge";

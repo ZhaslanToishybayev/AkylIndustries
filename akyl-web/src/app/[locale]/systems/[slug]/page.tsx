@@ -87,12 +87,6 @@ export default async function SystemPage({ params }: Props) {
                               backgroundColor: "#120A04",
                               border: "1px solid rgba(72,199,217,0.15)",
                             }}
-                            onMouseEnter={(e) => {
-                              e.currentTarget.style.borderColor = "rgba(72,199,217,0.4)";
-                            }}
-                            onMouseLeave={(e) => {
-                              e.currentTarget.style.borderColor = "rgba(72,199,217,0.15)";
-                            }}
                           >
                             <span
                               className="text-[9px] tracking-widest uppercase block mb-1"

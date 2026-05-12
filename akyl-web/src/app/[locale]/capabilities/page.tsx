@@ -1,3 +1,5 @@
+"use client";
+
 import { CAPABILITIES } from "@/lib/capabilities";
 import ClassifiedBadge from "@/components/ui/ClassifiedBadge";
 import PageHero from "@/components/ui/PageHero";

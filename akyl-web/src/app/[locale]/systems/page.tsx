@@ -1,3 +1,5 @@
+"use client";
+
 import { SYSTEMS } from "@/lib/systems";
 import ClassifiedBadge from "@/components/ui/ClassifiedBadge";
 import PageHero from "@/components/ui/PageHero";

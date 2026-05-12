@@ -1,3 +1,5 @@
+"use client";
+
 import { PROJECTS } from "@/lib/projects";
 import ClassifiedBadge from "@/components/ui/ClassifiedBadge";
 import PageHero from "@/components/ui/PageHero";
