@@ -127,11 +127,13 @@ export default function HeroSection() {
         }}
       />
 
-      {/* Tactical visualization */}
-      <TacticalViz />
+      {/* Tactical visualization — desktop only */}
+      <div className="hidden lg:block">
+        <TacticalViz />
+      </div>
 
       <div className="container relative z-10 pt-28 pb-24">
-        <div className="max-w-[52%]">
+        <div className="max-w-full lg:max-w-[52%]">
 
           {/* Label row */}
           <motion.div

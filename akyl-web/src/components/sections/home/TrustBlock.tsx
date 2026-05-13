@@ -51,11 +51,11 @@ export default function TrustBlock() {
           />
         </ScrollReveal>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 mt-14">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-14">
           {TRUST_ITEMS.map((item, i) => (
             <ScrollReveal key={item.title} delay={i * 0.08}>
               <div
-                className="group p-6 rounded-lg transition-all duration-300 h-full"
+                className="group p-8 rounded-lg transition-all duration-300 h-full"
                 style={{
                   backgroundColor: "#1C0F07",
                   border: "1px solid rgba(230, 199, 122, 0.1)",
