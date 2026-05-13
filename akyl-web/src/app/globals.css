@@ -40,7 +40,7 @@
 
 /* ─── Base ─── */
 :root {
-  --content-width: 1360px;
+  --content-width: 1560px;
   --section-y: clamp(64px, 7vw, 96px);
   --ease: cubic-bezier(0.25, 0.46, 0.45, 0.94);
 }
@@ -101,7 +101,7 @@ a {
   width: 100%;
   max-width: var(--content-width);
   margin-inline: auto;
-  padding-inline: max(32px, calc(50% - (var(--content-width) / 2) + 32px));
+  padding-inline: max(24px, calc(50% - (var(--content-width) / 2) + 24px));
 }
 
 @media (max-width: 768px) {
