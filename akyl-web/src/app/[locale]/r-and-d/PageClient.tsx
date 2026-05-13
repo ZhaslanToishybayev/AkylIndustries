@@ -82,12 +82,12 @@ export default function RndPageClient() {
           </ScrollReveal>
 
           {/* Directions grid */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {RND_DIRECTIONS.map((dir, i) => (
               <ScrollReveal key={dir.slug} delay={i * 0.06}>
                 <Link href={`/r-and-d/${dir.slug}`}>
                   <div
-                    className="p-6 rounded-lg h-full transition-all duration-300 flex flex-col gap-4 cursor-pointer"
+                    className="p-8 rounded-lg h-full transition-all duration-300 flex flex-col gap-5 cursor-pointer"
                     style={{
                       backgroundColor: "#1C0F07",
                       border: "1px solid rgba(230, 199, 122, 0.08)",

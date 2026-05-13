@@ -122,7 +122,7 @@ export default function MissionControlPageClient() {
           </ScrollReveal>
 
           {/* Platforms */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
             {PLATFORMS.map((plat, i) => (
               <ScrollReveal key={plat.code} delay={i * 0.08}>
                 <Link href={plat.href}>

@@ -40,12 +40,12 @@ export default function CoreSystemsPreview() {
           </div>
         </ScrollReveal>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
           {SYSTEMS.map((sys, i) => (
             <ScrollReveal key={sys.slug} delay={i * 0.06}>
               <Link href={`/systems/${sys.slug}`}>
                 <div
-                  className="group p-5 rounded-lg transition-all duration-300 h-full cursor-pointer"
+                  className="group p-6 rounded-lg transition-all duration-300 h-full cursor-pointer"
                   style={{
                     backgroundColor: "#1C0F07",
                     border: "1px solid rgba(230, 199, 122, 0.08)",

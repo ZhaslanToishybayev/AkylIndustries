@@ -80,12 +80,12 @@ export default function StrategicProjectsPreview() {
           </div>
         </ScrollReveal>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
           {PROJECTS.map((proj, i) => (
             <ScrollReveal key={proj.slug} delay={i * 0.08}>
               <Link href={`/projects/${proj.slug}`}>
                 <div
-                  className="group p-6 rounded-lg transition-all duration-300 h-full cursor-pointer flex flex-col gap-4"
+                  className="group p-7 rounded-lg transition-all duration-300 h-full cursor-pointer flex flex-col gap-5"
                   style={{
                     backgroundColor: "#1C0F07",
                     border: "1px solid rgba(230, 199, 122, 0.1)",

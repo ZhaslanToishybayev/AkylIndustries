@@ -30,12 +30,12 @@ export default function SystemsPageClient() {
 
       <section className="py-20" style={{ backgroundColor: "#0E0703" }}>
         <div className="container">
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {SYSTEMS.map((sys, i) => (
               <ScrollReveal key={sys.slug} delay={i * 0.06}>
                 <Link href={`/systems/${sys.slug}`}>
                   <div
-                    className="p-6 rounded-lg h-full transition-all duration-300 flex flex-col gap-4 cursor-pointer"
+                    className="p-8 rounded-lg h-full transition-all duration-300 flex flex-col gap-5 cursor-pointer"
                     style={{
                       backgroundColor: "#1C0F07",
                       border: "1px solid rgba(230, 199, 122, 0.08)",

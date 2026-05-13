@@ -76,7 +76,7 @@ export default function CareersPageClient() {
             {OPENINGS.map((job, i) => (
               <ScrollReveal key={job.title} delay={i * 0.06}>
                 <div
-                  className="p-6 rounded-lg transition-all duration-300"
+                  className="p-8 rounded-lg transition-all duration-300"
                   style={{
                     backgroundColor: "#1C0F07",
                     border: "1px solid rgba(230,199,122,0.08)",

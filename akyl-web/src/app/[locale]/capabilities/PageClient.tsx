@@ -18,12 +18,12 @@ export default function CapabilitiesPageClient() {
 
       <section className="py-20" style={{ backgroundColor: "#0E0703" }}>
         <div className="container">
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {CAPABILITIES.map((cap, i) => (
               <ScrollReveal key={cap.slug} delay={i * 0.05}>
                 <Link href={`/capabilities/${cap.slug}`}>
                   <div
-                    className="p-6 rounded-lg h-full transition-all duration-300 flex flex-col gap-3 cursor-pointer"
+                    className="p-8 rounded-lg h-full transition-all duration-300 flex flex-col gap-4 cursor-pointer"
                     style={{
                       backgroundColor: "#1C0F07",
                       border: "1px solid rgba(230, 199, 122, 0.08)",
