@@ -116,7 +116,7 @@ export default async function ProjectPage({ params }: Props) {
                         </div>
                         <div className="pb-6">
                           <span
-                            className="text-[9px] tracking-widest block mb-1"
+                            className="text-[11px] tracking-widest block mb-1"
                             style={{
                               color: ms.done ? "rgba(230,199,122,0.6)" : "rgba(240,232,220,0.25)",
                               fontFamily: "var(--font-unbounded)",
@@ -156,7 +156,7 @@ export default async function ProjectPage({ params }: Props) {
                         style={{ backgroundColor: STATUS_CONFIG[proj.status].color }}
                       />
                       <span
-                        className="text-[9px] tracking-widest uppercase"
+                        className="text-[11px] tracking-widest uppercase"
                         style={{ color: STATUS_CONFIG[proj.status].color, fontFamily: "var(--font-unbounded)" }}
                       >
                         {STATUS_CONFIG[proj.status].label}
@@ -166,7 +166,7 @@ export default async function ProjectPage({ params }: Props) {
 
                   <div className="border-t pt-4" style={{ borderColor: "rgba(230,199,122,0.08)" }}>
                     <div
-                      className="text-[9px] tracking-widest uppercase mb-2"
+                      className="text-[11px] tracking-widest uppercase mb-2"
                       style={{ color: "rgba(240,232,220,0.35)", fontFamily: "var(--font-unbounded)" }}
                     >
                       Программа
@@ -181,7 +181,7 @@ export default async function ProjectPage({ params }: Props) {
 
                   <div className="border-t pt-4" style={{ borderColor: "rgba(230,199,122,0.08)" }}>
                     <div
-                      className="text-[9px] tracking-widest uppercase mb-2"
+                      className="text-[11px] tracking-widest uppercase mb-2"
                       style={{ color: "rgba(240,232,220,0.35)", fontFamily: "var(--font-unbounded)" }}
                     >
                       Сроки
@@ -196,7 +196,7 @@ export default async function ProjectPage({ params }: Props) {
 
                   <div className="border-t pt-4" style={{ borderColor: "rgba(230,199,122,0.08)" }}>
                     <div
-                      className="text-[9px] tracking-widest uppercase mb-3"
+                      className="text-[11px] tracking-widest uppercase mb-3"
                       style={{ color: "rgba(240,232,220,0.35)", fontFamily: "var(--font-unbounded)" }}
                     >
                       Партнёры
@@ -205,7 +205,7 @@ export default async function ProjectPage({ params }: Props) {
                       {proj.partners.map((p) => (
                         <span
                           key={p}
-                          className="text-[10px] px-2 py-1 rounded"
+                          className="text-xs px-2 py-1 rounded"
                           style={{
                             color: "rgba(240,232,220,0.6)",
                             backgroundColor: "rgba(240,232,220,0.04)",

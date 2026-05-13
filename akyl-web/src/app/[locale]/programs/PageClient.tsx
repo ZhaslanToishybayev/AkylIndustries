@@ -39,20 +39,20 @@ export default function ProgramsPageClient() {
                     {/* Left: code + badge */}
                     <div className="flex flex-col gap-3 shrink-0 sm:w-48">
                       <span
-                        className="text-[9px] tracking-widest"
+                        className="text-[11px] tracking-widest"
                         style={{ color: "rgba(230,199,122,0.4)", fontFamily: "var(--font-unbounded)" }}
                       >
                         {prog.code}
                       </span>
                       <ClassifiedBadge variant={prog.badge} />
                       <div
-                        className="text-[9px] tracking-widest uppercase"
+                        className="text-[11px] tracking-widest uppercase"
                         style={{ color: "#48C7D9", fontFamily: "var(--font-unbounded)" }}
                       >
                         {prog.tag}
                       </div>
                       <div
-                        className="text-[10px]"
+                        className="text-xs"
                         style={{ color: "rgba(240,232,220,0.3)", fontFamily: "var(--font-commissioner)" }}
                       >
                         {prog.timeline}
@@ -69,7 +69,7 @@ export default function ProgramsPageClient() {
                           {prog.nameRu}
                         </h3>
                         <span
-                          className="text-[9px] tracking-widest uppercase px-2 py-0.5 rounded"
+                          className="text-[11px] tracking-widest uppercase px-2 py-0.5 rounded"
                           style={{
                             color: "rgba(240,232,220,0.4)",
                             backgroundColor: "rgba(240,232,220,0.04)",
@@ -91,7 +91,7 @@ export default function ProgramsPageClient() {
                     {/* Right: scope */}
                     <div className="shrink-0 sm:w-64">
                       <h4
-                        className="text-[9px] tracking-widest uppercase mb-3"
+                        className="text-[11px] tracking-widest uppercase mb-3"
                         style={{ color: "rgba(230,199,122,0.4)", fontFamily: "var(--font-unbounded)" }}
                       >
                         Объём программы

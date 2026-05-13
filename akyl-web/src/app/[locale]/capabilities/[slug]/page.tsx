@@ -29,7 +29,7 @@ export default async function CapabilityPage({ params }: Props) {
           <ScrollReveal>
             <div className="flex items-center gap-4 mb-10">
               <span
-                className="text-[9px] tracking-widest uppercase px-3 py-1 rounded"
+                className="text-[11px] tracking-widest uppercase px-3 py-1 rounded"
                 style={{
                   color: "#48C7D9",
                   backgroundColor: "rgba(72,199,217,0.08)",

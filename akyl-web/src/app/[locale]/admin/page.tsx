@@ -39,7 +39,7 @@ function LeadRow({ lead }: { lead: Lead }) {
       </td>
       <td className="py-3 pr-4">
         <span
-          className="px-2 py-0.5 rounded text-[9px] tracking-widest uppercase"
+          className="px-2 py-0.5 rounded text-[11px] tracking-widest uppercase"
           style={{
             color: PRIORITY_COLOR[lead.priority] ?? "#F0E8DC",
             backgroundColor: `${PRIORITY_COLOR[lead.priority] ?? "rgba(240,232,220,0.35)"}15`,
@@ -52,7 +52,7 @@ function LeadRow({ lead }: { lead: Lead }) {
       </td>
       <td className="py-3 pr-4">
         <span
-          className="px-2 py-0.5 rounded text-[9px] tracking-widest uppercase"
+          className="px-2 py-0.5 rounded text-[11px] tracking-widest uppercase"
           style={{
             color: TYPE_COLOR[lead.type] ?? "#F0E8DC",
             fontFamily: "var(--font-unbounded)",
@@ -91,7 +91,7 @@ export default async function AdminPage() {
         {/* Header */}
         <div className="mb-10">
           <div
-            className="text-[9px] tracking-widest uppercase mb-3"
+            className="text-[11px] tracking-widest uppercase mb-3"
             style={{ color: "rgba(230,199,122,0.4)", fontFamily: "var(--font-unbounded)" }}
           >
             Mission Control
@@ -127,7 +127,7 @@ export default async function AdminPage() {
                 {stat.value}
               </div>
               <div
-                className="text-[10px] tracking-widest uppercase"
+                className="text-xs tracking-widest uppercase"
                 style={{ color: "rgba(240,232,220,0.4)", fontFamily: "var(--font-unbounded)" }}
               >
                 {stat.label}
@@ -168,7 +168,7 @@ export default async function AdminPage() {
                     {["Date", "Priority", "Type", "Form", "Contact", "Email"].map((h) => (
                       <th
                         key={h}
-                        className="text-left py-3 pr-4 px-6 text-[9px] tracking-widest uppercase"
+                        className="text-left py-3 pr-4 px-6 text-[11px] tracking-widest uppercase"
                         style={{ color: "rgba(240,232,220,0.3)", fontFamily: "var(--font-unbounded)" }}
                       >
                         {h}

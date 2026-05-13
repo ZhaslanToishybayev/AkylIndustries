@@ -107,9 +107,9 @@ export default function CareersPageClient() {
                       {[job.dept, job.location, job.type].map((tag) => (
                         <span
                           key={tag}
-                          className="text-[9px] tracking-widest uppercase px-2 py-0.5 rounded"
+                          className="text-[11px] tracking-widest uppercase px-2 py-0.5 rounded"
                           style={{
-                            color: "rgba(240,232,220,0.5)",
+                            color: "rgba(240,232,220,0.65)",
                             backgroundColor: "rgba(240,232,220,0.04)",
                             border: "1px solid rgba(240,232,220,0.1)",
                             fontFamily: "var(--font-unbounded)",

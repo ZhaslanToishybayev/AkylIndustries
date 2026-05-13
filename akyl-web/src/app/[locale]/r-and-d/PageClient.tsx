@@ -10,7 +10,7 @@ function TrlBar({ trl }: { trl: number }) {
   return (
     <div className="flex items-center gap-2">
       <span
-        className="text-[9px] tracking-widest"
+        className="text-[11px] tracking-widest"
         style={{ color: "rgba(240,232,220,0.35)", fontFamily: "var(--font-unbounded)" }}
       >
         TRL
@@ -27,7 +27,7 @@ function TrlBar({ trl }: { trl: number }) {
         ))}
       </div>
       <span
-        className="text-[9px]"
+        className="text-[11px]"
         style={{ color: "rgba(230,199,122,0.5)", fontFamily: "var(--font-unbounded)" }}
       >
         {trl}/9
@@ -71,7 +71,7 @@ export default function RndPageClient() {
                     {stat.value}
                   </div>
                   <div
-                    className="text-[9px] tracking-widest uppercase"
+                    className="text-[11px] tracking-widest uppercase"
                     style={{ color: "rgba(240,232,220,0.35)", fontFamily: "var(--font-unbounded)" }}
                   >
                     {stat.label}
@@ -104,7 +104,7 @@ export default function RndPageClient() {
                     {/* Header */}
                     <div className="flex items-center justify-between">
                       <span
-                        className="text-[9px] tracking-widest"
+                        className="text-[11px] tracking-widest"
                         style={{ color: "rgba(230,199,122,0.4)", fontFamily: "var(--font-unbounded)" }}
                       >
                         {dir.code}
@@ -114,7 +114,7 @@ export default function RndPageClient() {
 
                     {/* Tag */}
                     <span
-                      className="text-[9px] tracking-widest uppercase px-2 py-0.5 rounded self-start"
+                      className="text-[11px] tracking-widest uppercase px-2 py-0.5 rounded self-start"
                       style={{
                         color: "#48C7D9",
                         backgroundColor: "rgba(72,199,217,0.08)",
@@ -127,7 +127,7 @@ export default function RndPageClient() {
 
                     {/* Name */}
                     <h3
-                      className="text-sm font-bold leading-snug"
+                      className="text-base font-bold leading-snug"
                       style={{ color: "#F0E8DC", fontFamily: "var(--font-unbounded)" }}
                     >
                       {dir.nameRu}
@@ -136,7 +136,7 @@ export default function RndPageClient() {
                     {/* Tagline */}
                     <p
                       className="text-sm leading-relaxed flex-1"
-                      style={{ color: "rgba(240,232,220,0.5)", fontFamily: "var(--font-commissioner)" }}
+                      style={{ color: "rgba(240,232,220,0.65)", fontFamily: "var(--font-commissioner)" }}
                     >
                       {dir.tagline}
                     </p>

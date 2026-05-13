@@ -83,7 +83,7 @@ export default function TrustBlock() {
                 </h3>
                 <p
                   className="text-sm leading-relaxed"
-                  style={{ color: "rgba(240, 232, 220, 0.5)", fontFamily: "var(--font-commissioner)" }}
+                  style={{ color: "rgba(240, 232, 220, 0.65)", fontFamily: "var(--font-commissioner)" }}
                 >
                   {item.desc}
                 </p>

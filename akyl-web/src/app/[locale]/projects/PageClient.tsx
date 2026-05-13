@@ -45,7 +45,7 @@ export default function ProjectsPageClient() {
                   >
                     <div className="flex items-center justify-between">
                       <span
-                        className="text-[9px] tracking-widest"
+                        className="text-[11px] tracking-widest"
                         style={{ color: "rgba(230,199,122,0.5)", fontFamily: "var(--font-unbounded)" }}
                       >
                         {proj.code}
@@ -54,7 +54,7 @@ export default function ProjectsPageClient() {
                     </div>
 
                     <h3
-                      className="text-sm font-bold leading-snug"
+                      className="text-base font-bold leading-snug"
                       style={{ color: "#F0E8DC", fontFamily: "var(--font-unbounded)" }}
                     >
                       {proj.nameRu}
@@ -62,14 +62,14 @@ export default function ProjectsPageClient() {
 
                     <p
                       className="text-sm leading-relaxed flex-1"
-                      style={{ color: "rgba(240,232,220,0.5)", fontFamily: "var(--font-commissioner)" }}
+                      style={{ color: "rgba(240,232,220,0.65)", fontFamily: "var(--font-commissioner)" }}
                     >
                       {proj.objective}
                     </p>
 
                     <div className="flex items-center justify-between pt-3 border-t" style={{ borderColor: "rgba(72,199,217,0.15)" }}>
                       <span
-                        className="text-[9px] tracking-widest uppercase"
+                        className="text-[11px] tracking-widest uppercase"
                         style={{ color: "#48C7D9", fontFamily: "var(--font-unbounded)" }}
                       >
                         {proj.program}
@@ -80,7 +80,7 @@ export default function ProjectsPageClient() {
                           style={{ backgroundColor: STATUS_CONFIG[proj.status].color }}
                         />
                         <span
-                          className="text-[9px] tracking-widest"
+                          className="text-[11px] tracking-widest"
                           style={{ color: STATUS_CONFIG[proj.status].color, fontFamily: "var(--font-unbounded)" }}
                         >
                           {STATUS_CONFIG[proj.status].label}

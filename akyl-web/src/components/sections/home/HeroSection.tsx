@@ -144,7 +144,7 @@ export default function HeroSection() {
           >
             <div className="w-8 h-px" style={{ backgroundColor: "#E6C77A" }} />
             <span
-              className="text-[10px] tracking-[0.35em] uppercase"
+              className="text-xs tracking-[0.35em] uppercase"
               style={{ color: "#E6C77A", fontFamily: "var(--font-unbounded)" }}
             >
               Akyl Industries · DefenseTech

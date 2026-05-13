@@ -70,7 +70,7 @@ export default function MissionControlPageClient() {
               }}
             >
               <div
-                className="text-[10px] tracking-widest uppercase mb-6"
+                className="text-xs tracking-widest uppercase mb-6"
                 style={{ color: "rgba(230,199,122,0.5)", fontFamily: "var(--font-unbounded)" }}
               >
                 Архитектура платформы
@@ -143,7 +143,7 @@ export default function MissionControlPageClient() {
                   >
                     <div className="flex items-center justify-between">
                       <span
-                        className="text-[9px] tracking-widest"
+                        className="text-[11px] tracking-widest"
                         style={{ color: "rgba(230,199,122,0.4)", fontFamily: "var(--font-unbounded)" }}
                       >
                         {plat.code}
@@ -153,7 +153,7 @@ export default function MissionControlPageClient() {
 
                     <div className="flex items-center gap-3">
                       <span
-                        className="text-[9px] tracking-widest uppercase px-2 py-0.5 rounded"
+                        className="text-[11px] tracking-widest uppercase px-2 py-0.5 rounded"
                         style={{
                           color: "#48C7D9",
                           backgroundColor: "rgba(72,199,217,0.08)",
@@ -166,7 +166,7 @@ export default function MissionControlPageClient() {
                     </div>
 
                     <h3
-                      className="text-sm font-bold leading-snug"
+                      className="text-base font-bold leading-snug"
                       style={{ color: "#F0E8DC", fontFamily: "var(--font-unbounded)" }}
                     >
                       {plat.nameRu}
@@ -183,7 +183,7 @@ export default function MissionControlPageClient() {
                       {plat.features.map((feat) => (
                         <span
                           key={feat}
-                          className="text-[9px] tracking-wide px-2 py-0.5 rounded"
+                          className="text-[11px] tracking-wide px-2 py-0.5 rounded"
                           style={{
                             color: "rgba(240,232,220,0.45)",
                             backgroundColor: "rgba(240,232,220,0.04)",

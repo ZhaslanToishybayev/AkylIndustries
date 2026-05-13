@@ -28,7 +28,7 @@ export default function PageHero({ label, badge, title, subtitle }: Props) {
               <>
                 <div className="w-6 h-px" style={{ backgroundColor: "#E6C77A" }} />
                 <span
-                  className="text-[10px] tracking-[0.3em] uppercase"
+                  className="text-xs tracking-[0.3em] uppercase"
                   style={{ color: "#E6C77A", fontFamily: "var(--font-unbounded)" }}
                 >
                   {label}

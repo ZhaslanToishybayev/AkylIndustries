@@ -107,7 +107,7 @@ export default function GovernmentPage() {
                     {CONTACTS.map((c) => (
                       <div key={c.label} className="flex flex-col gap-1">
                         <span
-                          className="text-[9px] tracking-widest uppercase"
+                          className="text-[11px] tracking-widest uppercase"
                           style={{ color: "rgba(240,232,220,0.35)", fontFamily: "var(--font-unbounded)" }}
                         >
                           {c.label}

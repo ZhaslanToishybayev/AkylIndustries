@@ -94,7 +94,7 @@ export default function Footer() {
           {columns.map((col) => (
             <div key={col.title} className="flex flex-col gap-4">
               <span
-                className="text-[10px] tracking-widest uppercase font-semibold"
+                className="text-xs tracking-widest uppercase font-semibold"
                 style={{ color: "#E6C77A", fontFamily: "var(--font-unbounded)" }}
               >
                 {col.title}
@@ -130,7 +130,7 @@ export default function Footer() {
             {t("copyright")}
           </p>
           <p
-            className="text-[10px] tracking-widest uppercase"
+            className="text-xs tracking-widest uppercase"
             style={{ color: "rgba(72, 199, 217, 0.4)" }}
           >
             Defense-Grade Infrastructure

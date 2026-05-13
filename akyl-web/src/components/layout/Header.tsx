@@ -75,7 +75,7 @@ export default function Header() {
                 Akyl Industries
               </span>
               <span
-                className="text-[10px] tracking-widest uppercase"
+                className="text-xs tracking-widest uppercase"
                 style={{ color: "rgba(230,199,122,0.7)" }}
               >
                 DefenseTech
@@ -110,7 +110,7 @@ export default function Header() {
                 <button
                   key={code}
                   onClick={() => switchLocale(code)}
-                  className="px-2 py-1 text-[10px] tracking-widest uppercase transition-all duration-200 rounded"
+                  className="px-2 py-1 text-xs tracking-widest uppercase transition-all duration-200 rounded"
                   style={{
                     color: locale === code ? "#E6C77A" : "rgba(240, 232, 220, 0.4)",
                     backgroundColor: locale === code ? "rgba(230, 199, 122, 0.1)" : "transparent",

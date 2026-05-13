@@ -89,7 +89,7 @@ export default async function SystemPage({ params }: Props) {
                             }}
                           >
                             <span
-                              className="text-[9px] tracking-widest uppercase block mb-1"
+                              className="text-[11px] tracking-widest uppercase block mb-1"
                               style={{ color: "#48C7D9", fontFamily: "var(--font-unbounded)" }}
                             >
                               {cap.tag}
@@ -122,7 +122,7 @@ export default async function SystemPage({ params }: Props) {
                   <div className="flex items-center gap-3 mb-6">
                     <ClassifiedBadge variant={sys.badge} />
                     <span
-                      className="text-[9px] tracking-widest uppercase px-2 py-0.5 rounded"
+                      className="text-[11px] tracking-widest uppercase px-2 py-0.5 rounded"
                       style={{
                         color: "#48C7D9",
                         backgroundColor: "rgba(72,199,217,0.08)",
@@ -145,7 +145,7 @@ export default async function SystemPage({ params }: Props) {
                     {sys.specs.map((spec) => (
                       <div key={spec.label} className="flex justify-between items-center py-2 border-b" style={{ borderColor: "rgba(230,199,122,0.06)" }}>
                         <span
-                          className="text-[10px] tracking-wide"
+                          className="text-xs tracking-wide"
                           style={{ color: "rgba(240,232,220,0.4)", fontFamily: "var(--font-commissioner)" }}
                         >
                           {spec.label}
@@ -168,7 +168,7 @@ export default async function SystemPage({ params }: Props) {
                       }}
                     />
                     <span
-                      className="text-[9px] tracking-widest uppercase"
+                      className="text-[11px] tracking-widest uppercase"
                       style={{
                         color: sys.status === "active" ? "#4CAF82" : sys.status === "testing" ? "#E6C77A" : "#48C7D9",
                         fontFamily: "var(--font-unbounded)",

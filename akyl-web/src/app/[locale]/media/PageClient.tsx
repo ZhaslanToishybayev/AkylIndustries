@@ -62,7 +62,7 @@ export default function MediaPageClient() {
               {CATEGORIES.map((cat, i) => (
                 <button
                   key={cat}
-                  className="px-3 py-1.5 rounded text-[10px] tracking-widest uppercase transition-all duration-200"
+                  className="px-3 py-1.5 rounded text-xs tracking-widest uppercase transition-all duration-200"
                   style={{
                     color: i === 0 ? "#E6C77A" : "rgba(240,232,220,0.45)",
                     backgroundColor: i === 0 ? "rgba(230,199,122,0.1)" : "transparent",
@@ -98,7 +98,7 @@ export default function MediaPageClient() {
                 >
                   <div className="flex items-center gap-3">
                     <span
-                      className="text-[9px] tracking-widest uppercase px-2 py-0.5 rounded"
+                      className="text-[11px] tracking-widest uppercase px-2 py-0.5 rounded"
                       style={{
                         color: "#48C7D9",
                         backgroundColor: "rgba(72,199,217,0.08)",
@@ -110,19 +110,19 @@ export default function MediaPageClient() {
                     </span>
                   </div>
                   <h3
-                    className="text-sm font-bold leading-snug"
+                    className="text-base font-bold leading-snug"
                     style={{ color: "#F0E8DC", fontFamily: "var(--font-unbounded)" }}
                   >
                     {item.title}
                   </h3>
                   <p
                     className="text-sm leading-relaxed flex-1"
-                    style={{ color: "rgba(240,232,220,0.5)", fontFamily: "var(--font-commissioner)" }}
+                    style={{ color: "rgba(240,232,220,0.65)", fontFamily: "var(--font-commissioner)" }}
                   >
                     {item.excerpt}
                   </p>
                   <div
-                    className="text-[10px] pt-3 border-t"
+                    className="text-xs pt-3 border-t"
                     style={{
                       color: "rgba(240,232,220,0.3)",
                       borderColor: "rgba(230,199,122,0.08)",

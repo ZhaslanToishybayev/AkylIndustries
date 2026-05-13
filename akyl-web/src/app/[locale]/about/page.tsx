@@ -174,7 +174,7 @@ export default function AboutPage() {
                     {person.name}
                   </h3>
                   <div
-                    className="text-[9px] tracking-widest uppercase mb-3"
+                    className="text-[11px] tracking-widest uppercase mb-3"
                     style={{ color: "#48C7D9", fontFamily: "var(--font-unbounded)" }}
                   >
                     {person.role}

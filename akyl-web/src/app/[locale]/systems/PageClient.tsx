@@ -52,7 +52,7 @@ export default function SystemsPageClient() {
                     {/* Top row */}
                     <div className="flex items-center justify-between">
                       <span
-                        className="text-[9px] tracking-widest uppercase px-2 py-0.5 rounded"
+                        className="text-[11px] tracking-widest uppercase px-2 py-0.5 rounded"
                         style={{
                           color: "#48C7D9",
                           backgroundColor: "rgba(72,199,217,0.08)",
@@ -67,7 +67,7 @@ export default function SystemsPageClient() {
 
                     {/* Code */}
                     <span
-                      className="text-[9px] tracking-widest"
+                      className="text-[11px] tracking-widest"
                       style={{ color: "rgba(230,199,122,0.35)", fontFamily: "var(--font-unbounded)" }}
                     >
                       {sys.code}
@@ -75,7 +75,7 @@ export default function SystemsPageClient() {
 
                     {/* Name */}
                     <h3
-                      className="text-sm font-bold leading-snug"
+                      className="text-base font-bold leading-snug"
                       style={{ color: "#F0E8DC", fontFamily: "var(--font-unbounded)" }}
                     >
                       {sys.nameRu}
@@ -84,7 +84,7 @@ export default function SystemsPageClient() {
                     {/* Tagline */}
                     <p
                       className="text-sm leading-relaxed flex-1"
-                      style={{ color: "rgba(240,232,220,0.5)", fontFamily: "var(--font-commissioner)" }}
+                      style={{ color: "rgba(240,232,220,0.65)", fontFamily: "var(--font-commissioner)" }}
                     >
                       {sys.tagline}
                     </p>
@@ -96,7 +96,7 @@ export default function SystemsPageClient() {
                         style={{ backgroundColor: STATUS_COLOR[sys.status] }}
                       />
                       <span
-                        className="text-[9px] tracking-widest uppercase"
+                        className="text-[11px] tracking-widest uppercase"
                         style={{ color: STATUS_COLOR[sys.status], fontFamily: "var(--font-unbounded)" }}
                       >
                         {STATUS_LABEL[sys.status]}

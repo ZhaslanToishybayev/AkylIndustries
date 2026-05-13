@@ -39,7 +39,7 @@ export default function CapabilitiesPageClient() {
                   >
                     <div className="flex items-center justify-between">
                       <span
-                        className="text-[9px] tracking-widest"
+                        className="text-[11px] tracking-widest"
                         style={{ color: "rgba(230,199,122,0.4)", fontFamily: "var(--font-unbounded)" }}
                       >
                         {cap.code}
@@ -48,7 +48,7 @@ export default function CapabilitiesPageClient() {
                     </div>
                     <div>
                       <span
-                        className="text-[9px] tracking-widest uppercase px-2 py-0.5 rounded"
+                        className="text-[11px] tracking-widest uppercase px-2 py-0.5 rounded"
                         style={{
                           color: "#48C7D9",
                           backgroundColor: "rgba(72,199,217,0.08)",
@@ -60,14 +60,14 @@ export default function CapabilitiesPageClient() {
                       </span>
                     </div>
                     <h3
-                      className="text-sm font-bold leading-snug"
+                      className="text-base font-bold leading-snug"
                       style={{ color: "#F0E8DC", fontFamily: "var(--font-unbounded)" }}
                     >
                       {cap.nameRu}
                     </h3>
                     <p
                       className="text-sm leading-relaxed flex-1"
-                      style={{ color: "rgba(240,232,220,0.5)", fontFamily: "var(--font-commissioner)" }}
+                      style={{ color: "rgba(240,232,220,0.65)", fontFamily: "var(--font-commissioner)" }}
                     >
                       {cap.summary}
                     </p>

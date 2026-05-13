@@ -13,7 +13,7 @@ export default function SectionHeader({ label, title, subtitle, align = "left" }
         <div className={`flex items-center gap-3 ${isCenter ? "justify-center" : ""}`}>
           <div className="w-6 h-px" style={{ backgroundColor: "#E6C77A" }} />
           <span
-            className="text-[10px] tracking-[0.3em] uppercase"
+            className="text-xs tracking-[0.3em] uppercase"
             style={{ color: "#E6C77A", fontFamily: "var(--font-unbounded)" }}
           >
             {label}
@@ -25,7 +25,7 @@ export default function SectionHeader({ label, title, subtitle, align = "left" }
         style={{
           color: "#F0E8DC",
           fontFamily: "var(--font-unbounded)",
-          fontSize: "clamp(1.8rem, 3.5vw, 3rem)",
+          fontSize: "clamp(2.2rem, 4vw, 3.75rem)",
         }}
       >
         {title}

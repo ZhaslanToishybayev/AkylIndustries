@@ -14,7 +14,7 @@ export default function ClassifiedBadge({ variant = "classified", label }: Props
   const text = label ?? variant.toUpperCase();
   return (
     <span
-      className="inline-flex items-center px-2 py-0.5 text-[9px] tracking-[0.2em] uppercase font-semibold rounded"
+      className="inline-flex items-center px-2 py-0.5 text-[11px] tracking-[0.2em] uppercase font-semibold rounded"
       style={{
         color: s.color,
         backgroundColor: s.bg,

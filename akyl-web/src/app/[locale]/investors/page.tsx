@@ -85,7 +85,7 @@ export default function InvestorsPage() {
                     {m.value}
                   </div>
                   <div
-                    className="text-[9px] tracking-widest uppercase"
+                    className="text-[11px] tracking-widest uppercase"
                     style={{ color: "rgba(240,232,220,0.35)", fontFamily: "var(--font-unbounded)" }}
                   >
                     {m.label}

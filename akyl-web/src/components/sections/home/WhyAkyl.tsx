@@ -77,7 +77,7 @@ export default function WhyAkyl() {
                   <AnimatedCounter target={stat.value} suffix={stat.suffix} />
                 </div>
                 <div
-                  className="text-[9px] tracking-widest uppercase"
+                  className="text-[11px] tracking-widest uppercase"
                   style={{ color: "rgba(240,232,220,0.4)", fontFamily: "var(--font-unbounded)" }}
                 >
                   {stat.label}
@@ -88,11 +88,11 @@ export default function WhyAkyl() {
         </div>
 
         {/* Advantages grid */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
           {ADVANTAGES.map((adv, i) => (
             <ScrollReveal key={adv.code} delay={i * 0.07}>
               <div
-                className="p-6 rounded-lg h-full transition-all duration-300"
+                className="p-8 rounded-lg h-full transition-all duration-300"
                 style={{
                   backgroundColor: "#1C0F07",
                   border: "1px solid rgba(230, 199, 122, 0.08)",
@@ -105,20 +105,20 @@ export default function WhyAkyl() {
                 }}
               >
                 <div
-                  className="text-[9px] tracking-widest mb-4"
+                  className="text-[11px] tracking-widest mb-4"
                   style={{ color: "rgba(230,199,122,0.35)", fontFamily: "var(--font-unbounded)" }}
                 >
                   {adv.code}
                 </div>
                 <h3
-                  className="text-sm font-bold mb-3 leading-snug"
+                  className="text-base font-bold mb-3 leading-snug"
                   style={{ color: "#F0E8DC", fontFamily: "var(--font-unbounded)" }}
                 >
                   {adv.title}
                 </h3>
                 <p
                   className="text-sm leading-relaxed"
-                  style={{ color: "rgba(240,232,220,0.5)", fontFamily: "var(--font-commissioner)" }}
+                  style={{ color: "rgba(240,232,220,0.65)", fontFamily: "var(--font-commissioner)" }}
                 >
                   {adv.desc}
                 </p>

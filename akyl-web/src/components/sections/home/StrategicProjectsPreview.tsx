@@ -72,7 +72,7 @@ export default function StrategicProjectsPreview() {
             />
             <Link
               href="/projects"
-              className="text-[10px] tracking-widest uppercase shrink-0 transition-colors duration-200"
+              className="text-xs tracking-widest uppercase shrink-0 transition-colors duration-200"
               style={{ color: "rgba(230,199,122,0.6)", fontFamily: "var(--font-unbounded)" }}
             >
               Все проекты →
@@ -102,7 +102,7 @@ export default function StrategicProjectsPreview() {
                   {/* Header */}
                   <div className="flex items-center justify-between">
                     <span
-                      className="text-[9px] tracking-widest"
+                      className="text-[11px] tracking-widest"
                       style={{ color: "rgba(230,199,122,0.5)", fontFamily: "var(--font-unbounded)" }}
                     >
                       {proj.code}
@@ -112,7 +112,7 @@ export default function StrategicProjectsPreview() {
 
                   {/* Title */}
                   <h3
-                    className="text-sm font-bold leading-snug"
+                    className="text-base font-bold leading-snug"
                     style={{ color: "#F0E8DC", fontFamily: "var(--font-unbounded)" }}
                   >
                     {proj.name}
@@ -121,14 +121,14 @@ export default function StrategicProjectsPreview() {
                   {/* Objective */}
                   <p
                     className="text-sm leading-relaxed flex-1"
-                    style={{ color: "rgba(240,232,220,0.5)", fontFamily: "var(--font-commissioner)" }}
+                    style={{ color: "rgba(240,232,220,0.65)", fontFamily: "var(--font-commissioner)" }}
                   >
                     {proj.objective}
                   </p>
 
                   {/* Program tag */}
                   <div
-                    className="text-[9px] tracking-widest uppercase pt-3 border-t"
+                    className="text-[11px] tracking-widest uppercase pt-3 border-t"
                     style={{
                       color: "#48C7D9",
                       borderColor: "rgba(72,199,217,0.15)",

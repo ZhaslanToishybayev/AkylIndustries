@@ -17,7 +17,7 @@ export default function AdminLoginPage() {
         style={{ backgroundColor: "#1C0F07", border: "1px solid rgba(230,199,122,0.15)" }}
       >
         <div
-          className="text-[9px] tracking-widest uppercase mb-6 text-center"
+          className="text-[11px] tracking-widest uppercase mb-6 text-center"
           style={{ color: "rgba(230,199,122,0.4)", fontFamily: "var(--font-unbounded)" }}
         >
           Akyl Industries — Secure Access
@@ -34,7 +34,7 @@ export default function AdminLoginPage() {
           <div className="flex flex-col gap-1.5">
             <label
               htmlFor="password"
-              className="text-[10px] tracking-widest uppercase"
+              className="text-xs tracking-widest uppercase"
               style={{ color: "rgba(240,232,220,0.45)", fontFamily: "var(--font-unbounded)" }}
             >
               Access Code

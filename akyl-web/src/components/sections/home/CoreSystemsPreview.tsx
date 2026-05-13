@@ -32,7 +32,7 @@ export default function CoreSystemsPreview() {
             />
             <Link
               href="/systems"
-              className="text-[10px] tracking-widest uppercase shrink-0 transition-colors duration-200"
+              className="text-xs tracking-widest uppercase shrink-0 transition-colors duration-200"
               style={{ color: "rgba(230,199,122,0.6)", fontFamily: "var(--font-unbounded)" }}
             >
               Все системы →
@@ -61,7 +61,7 @@ export default function CoreSystemsPreview() {
                 >
                   <div className="flex items-start justify-between mb-4">
                     <span
-                      className="text-[9px] tracking-widest uppercase px-2 py-0.5 rounded"
+                      className="text-[11px] tracking-widest uppercase px-2 py-0.5 rounded"
                       style={{
                         color: "#48C7D9",
                         backgroundColor: "rgba(72,199,217,0.08)",

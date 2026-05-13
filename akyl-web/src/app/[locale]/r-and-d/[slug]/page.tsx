@@ -27,19 +27,19 @@ function TrlBar({ trl }: { trl: number }) {
       </div>
       <div className="flex justify-between">
         <span
-          className="text-[9px] tracking-widest"
+          className="text-[11px] tracking-widest"
           style={{ color: "rgba(240,232,220,0.3)", fontFamily: "var(--font-unbounded)" }}
         >
           TRL 1
         </span>
         <span
-          className="text-[9px] tracking-widest"
+          className="text-[11px] tracking-widest"
           style={{ color: "#E6C77A", fontFamily: "var(--font-unbounded)" }}
         >
           TRL {trl} — {labels[trl - 1]}
         </span>
         <span
-          className="text-[9px] tracking-widest"
+          className="text-[11px] tracking-widest"
           style={{ color: "rgba(240,232,220,0.3)", fontFamily: "var(--font-unbounded)" }}
         >
           TRL 9
@@ -157,7 +157,7 @@ export default async function RndDirectionPage({ params }: Props) {
                   <div className="flex items-center gap-3 mb-6 flex-wrap">
                     <ClassifiedBadge variant={dir.badge} />
                     <span
-                      className="text-[9px] tracking-widest uppercase px-2 py-0.5 rounded"
+                      className="text-[11px] tracking-widest uppercase px-2 py-0.5 rounded"
                       style={{
                         color: "#48C7D9",
                         backgroundColor: "rgba(72,199,217,0.08)",
@@ -172,7 +172,7 @@ export default async function RndDirectionPage({ params }: Props) {
                   <div className="space-y-4">
                     <div className="py-3 border-b" style={{ borderColor: "rgba(230,199,122,0.06)" }}>
                       <div
-                        className="text-[9px] tracking-widest uppercase mb-1"
+                        className="text-[11px] tracking-widest uppercase mb-1"
                         style={{ color: "rgba(240,232,220,0.35)", fontFamily: "var(--font-unbounded)" }}
                       >
                         Публикации
@@ -187,7 +187,7 @@ export default async function RndDirectionPage({ params }: Props) {
 
                     <div className="py-3 border-b" style={{ borderColor: "rgba(230,199,122,0.06)" }}>
                       <div
-                        className="text-[9px] tracking-widest uppercase mb-1"
+                        className="text-[11px] tracking-widest uppercase mb-1"
                         style={{ color: "rgba(240,232,220,0.35)", fontFamily: "var(--font-unbounded)" }}
                       >
                         Патентов
@@ -202,7 +202,7 @@ export default async function RndDirectionPage({ params }: Props) {
 
                     <div className="py-3">
                       <div
-                        className="text-[9px] tracking-widest uppercase mb-1"
+                        className="text-[11px] tracking-widest uppercase mb-1"
                         style={{ color: "rgba(240,232,220,0.35)", fontFamily: "var(--font-unbounded)" }}
                       >
                         TRL

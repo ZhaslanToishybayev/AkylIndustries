@@ -80,7 +80,7 @@ export default function ContactPage() {
                         {office.city}
                       </h3>
                       <span
-                        className="text-[9px] tracking-widest uppercase px-2 py-0.5 rounded"
+                        className="text-[11px] tracking-widest uppercase px-2 py-0.5 rounded"
                         style={{
                           color: "#48C7D9",
                           backgroundColor: "rgba(72,199,217,0.08)",
@@ -99,7 +99,7 @@ export default function ContactPage() {
                       ].map((row) => (
                         <div key={row.label}>
                           <div
-                            className="text-[9px] tracking-widest uppercase mb-0.5"
+                            className="text-[11px] tracking-widest uppercase mb-0.5"
                             style={{ color: "rgba(240,232,220,0.35)", fontFamily: "var(--font-unbounded)" }}
                           >
                             {row.label}
